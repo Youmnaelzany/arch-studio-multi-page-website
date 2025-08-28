@@ -10,6 +10,8 @@
 - font-bold text-[2rem] leading-10 tracking-normal
 - Body; League Spartan Medium; 18px; 24px Line; 0 Character
 - font-medium text-lg leading-6 tracking-normal
+- button bold 18px 25 line tracking 0
+- font-bold text-lg leading-[1.5625rem] tracking-normal
 
 ## COLORS
 
